@@ -1,0 +1,3 @@
+proof_id,proof_type,module,network,input_reference,output_hash,status,grant_relevance_score,notes,created_at
+FDC_1,FTSO,Flare Oracle Vault,Coston2,FTSO price feed,75900577,PLANNED,90,FTSO V2 integration,2026-05-27T11:03:49.162Z
+FDC_2,FDC,Transaction Evidence Engine,Coston2,External data attestation,0aa5070a,PLANNED,85,FDC architecture mapped,2026-05-27T11:03:49.162Z

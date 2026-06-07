@@ -1,0 +1,5 @@
+normalized_network,tx_hash_rows,unique_tx_hashes,source_files
+XRPL Testnet,413,338,3
+XRPL WASM Devnet,14,14,1
+XRPL Devnet,12,12,1
+Xahau Testnet,12,12,1

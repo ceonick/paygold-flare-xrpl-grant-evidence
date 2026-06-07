@@ -1,0 +1,6 @@
+evidence_layer,records,unique_items,classification,notes
+Direct blockchain transaction hash rows,451,376,project-owned testnet transaction evidence,Rows with directly verifiable blockchain transaction hashes from user-confirmed project exports.
+Duplicate direct transaction references,75,,duplicate_reference,Multiple evidence rows may reference the same underlying testnet transaction.
+ProofHashRegister records,50,34,project-owned proof-hash / chain-of-custody evidence,"SHA-256 proof hashes, not direct explorer transaction hashes."
+Imported grant-evidence add-on files,14,,project-owned grant proof map,"Coston/Coston2 placeholders, Oracle Health, FDC/FTSO, FAssets/FXRP and manifest/hash files imported without deleting existing evidence."
+Module registry rows in imported add-on,21,21,project-owned module coverage,Cleaned module registry imported as supplementary add-on.

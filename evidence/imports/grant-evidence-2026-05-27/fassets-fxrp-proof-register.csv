@@ -1,0 +1,5 @@
+proof_id,asset,source_network,target_network,xrpl_tx_hash,coston2_tx_hash,proof_stage,status,notes,created_at
+FA_1,FXRP,XRPL_Testnet,Coston2,4A8E7B4C8EFF01EDD26041B01D2BCF396650214DB0203FB1CA5398E7116A367B,,prototype,PARTIAL_VERIFIED,FXRP: XRP locked on XRPL, FAssets minted on Flare. Testnet simulation only.,2026-05-27T11:03:50.123Z
+FA_2,FBTC,Bitcoin_Testnet,Coston2,,,planned,PLANNED,FBTC roadmap,2026-05-27T11:03:50.123Z
+FA_POC_1,FXRP,XRPL_Testnet,Coston2,PENDING_XRPL_TX,,prototype,PARTIAL_VERIFIED,ACTIVE — TESTNET_SIMULATION_ONLY,2026-05-27T09:18:41.028000
+FA_POC_2,FXRP,XRPL_Testnet,Coston2,PENDING_XRPL_TX,,prototype,PARTIAL_VERIFIED,ACTIVE — TESTNET_SIMULATION_ONLY,2026-05-24T02:04:45.943000

@@ -1,0 +1,5 @@
+hash_type,rows,unique_hashes
+direct_blockchain_tx_hash,451,376
+fee_proof_hash,100,100
+proof_hash_register_sha256,50,34
+transaction_payload_hash,400,325

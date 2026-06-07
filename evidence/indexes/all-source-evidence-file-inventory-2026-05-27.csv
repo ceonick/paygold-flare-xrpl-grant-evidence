@@ -1,0 +1,6 @@
+source_file,source_kind,records,included_path
+all-networks-transactions-2026-05-25.csv,uploaded_csv,100,evidence/source-uploads/all-networks-transactions-2026-05-25.csv
+paygold-day1-testnet-evidence-2026-05-26.zip::transaction_evidence_register.csv,uploaded_zip_csv,400,evidence/day1/2026-05-26/transaction_evidence_register.csv
+paygold-day1-testnet-evidence-2026-05-26.zip::fee_evidence_register.csv,uploaded_zip_csv,100,evidence/day1/2026-05-26/fee_evidence_register.csv
+grant-evidence-2026-05-27.zip::github-ready/fassets-fxrp-proof-register.csv,uploaded_zip_csv,4,evidence/imports/grant-evidence-2026-05-27/fassets-fxrp-proof-register.csv
+proof_register_1779885151263.zip::proof_hash_register.csv,uploaded_zip_csv,50,evidence/hashes/proof_hash_register_public_safe_2026-05-27.csv
