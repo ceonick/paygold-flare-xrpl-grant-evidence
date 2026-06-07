@@ -1,0 +1,20 @@
+{
+  "package_type": "public-online-evidence-only-no-source-code",
+  "date": "2026-06-07",
+  "source_package": "paygold-flare-xrpl-ripple-public-safe-github-upload-final-2026-06-07.zip",
+  "output_package": "paygold-flare-xrpl-ripple-online-safe-no-source-github-2026-06-07.zip",
+  "kept_files_count": 172,
+  "removed_files_count": 22,
+  "added_public_online_notice_files_count": 6,
+  "removed_categories": [
+    "scripts",
+    "config",
+    "nested archives/raw uploads",
+    "source/deployment file types",
+    "self-healing implementation logs"
+  ],
+  "no_production_source_code_included": true,
+  "no_private_keys_seed_phrases_mnemonics_intended": true,
+  "public_use": "Flare grant review, XRPL/Ripple ecosystem review, technical due diligence, controlled business evaluation",
+  "license": "Proprietary / All Rights Reserved / No open-source license granted"
+}

@@ -1,0 +1,57 @@
+{
+  "project": "Paygold Systems × Flare × XRPL Public Online Evidence Repository",
+  "version": "v1.0.8-public-online-evidence-fix-2026-06-07",
+  "last_updated": "2026-06-07",
+  "package_type": "public-online-evidence-only-no-source-code",
+  "public_safe": true,
+  "testnet_only": true,
+  "no_production_source_code_included": true,
+  "excluded_public_categories": [
+    "scripts",
+    "config",
+    "evidence/source-uploads",
+    "production source code",
+    "private automation",
+    "raw uploads",
+    "nested archives"
+  ],
+  "evidence_summary": {
+    "direct_blockchain_tx_hash_rows": 451,
+    "unique_direct_blockchain_tx_hashes": 376,
+    "supporting_hash_rows": 550,
+    "total_hash_bearing_evidence_rows": 1001,
+    "unique_hash_values_across_all_evidence": 835,
+    "proof_hash_register_records": 50,
+    "unique_sha256_proof_hashes": 34,
+    "module_grant_records": 13508,
+    "modules_total": 21,
+    "modules_passed": 20,
+    "modules_partial_mapped": 1
+  },
+  "primary_entrypoints": [
+    "README.md",
+    "ONLINE_PUBLIC_README.md",
+    "PROPRIETARY_IP_NOTICE.md",
+    "NO_SOURCE_CODE_INCLUDED.md",
+    "docs/evidence/TECHNICAL_EVIDENCE_INDEX.md",
+    "docs/evidence/ALL_PROJECT_OWNED_TESTNET_EVIDENCE_MASTER_INDEX_2026-05-27.md",
+    "docs/grant/FLARE_RIPPLE_BUSINESS_EVIDENCE_PACK_2026-05-27.md",
+    "MODULE_REGISTRY.md"
+  ],
+  "primary_machine_readable_indexes": [
+    "evidence/indexes/all-project-owned-direct-transactions-master-index-2026-05-27.csv",
+    "evidence/indexes/all-project-owned-hash-evidence-master-index-2026-05-27.csv",
+    "evidence/indexes/all-project-owned-evidence-master-summary-2026-05-27.json"
+  ],
+  "public_safety_rules": [
+    "No private keys",
+    "No seed phrases",
+    "No wallet secrets",
+    "No production API keys",
+    "No Supabase service-role keys",
+    "No customer data",
+    "No mainnet custody data",
+    "No financial advice",
+    "No profit guarantee"
+  ]
+}

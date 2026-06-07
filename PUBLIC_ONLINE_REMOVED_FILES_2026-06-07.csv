@@ -1,0 +1,23 @@
+path,reason
+config/coston-owned-testnet-scope.json,Removed from public online package: config/scope files may contain wallet/account scope and operational setup; keep private or add manually as placeholders.
+config/coston-project-addresses.example.json,Removed from public online package: config/scope files may contain wallet/account scope and operational setup; keep private or add manually as placeholders.
+config/coston2-owned-testnet-scope.json,Removed from public online package: config/scope files may contain wallet/account scope and operational setup; keep private or add manually as placeholders.
+config/coston2-project-addresses.example.json,Removed from public online package: config/scope files may contain wallet/account scope and operational setup; keep private or add manually as placeholders.
+config/flare-protocol-proof-scope.json,Removed from public online package: config/scope files may contain wallet/account scope and operational setup; keep private or add manually as placeholders.
+config/xahau-testnet-owned-scope.json,Removed from public online package: config/scope files may contain wallet/account scope and operational setup; keep private or add manually as placeholders.
+config/xrpl-extended-testnet-accounts.json,Removed from public online package: config/scope files may contain wallet/account scope and operational setup; keep private or add manually as placeholders.
+config/xrpl-project-accounts.json,Removed from public online package: config/scope files may contain wallet/account scope and operational setup; keep private or add manually as placeholders.
+config/xrpl-testnet-owned-scope.json,Removed from public online package: config/scope files may contain wallet/account scope and operational setup; keep private or add manually as placeholders.
+evidence/day1/2026-05-26/self_healing_log.jsonl,Removed from public online package: internal AI/self-healing operational logs are kept private IP.
+scripts/README_ADDED_TESTNET_LAYERS.md,"Removed from public online package: executable/export scripts are kept private to protect source code, automation logic and IP."
+scripts/README_EXPORT_INSTRUCTIONS.md,"Removed from public online package: executable/export scripts are kept private to protect source code, automation logic and IP."
+scripts/coston2_continuous_capture_runner.py,"Removed from public online package: executable/export scripts are kept private to protect source code, automation logic and IP."
+scripts/export_all_added_testnet_layers.py,"Removed from public online package: executable/export scripts are kept private to protect source code, automation logic and IP."
+scripts/export_all_testnet_evidence.py,"Removed from public online package: executable/export scripts are kept private to protect source code, automation logic and IP."
+scripts/export_coston2_project_transactions.py,"Removed from public online package: executable/export scripts are kept private to protect source code, automation logic and IP."
+scripts/export_coston2_transactions.py,"Removed from public online package: executable/export scripts are kept private to protect source code, automation logic and IP."
+scripts/export_coston_transactions.py,"Removed from public online package: executable/export scripts are kept private to protect source code, automation logic and IP."
+scripts/export_flare_evm_project_transactions.py,"Removed from public online package: executable/export scripts are kept private to protect source code, automation logic and IP."
+scripts/export_xrpl_family_project_transactions.py,"Removed from public online package: executable/export scripts are kept private to protect source code, automation logic and IP."
+scripts/export_xrpl_testnet_transactions.py,"Removed from public online package: executable/export scripts are kept private to protect source code, automation logic and IP."
+scripts/validate_all_networks_transactions.py,"Removed from public online package: executable/export scripts are kept private to protect source code, automation logic and IP."
